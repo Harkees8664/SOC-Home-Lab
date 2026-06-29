@@ -16,7 +16,6 @@ The goal is to simulate a real-world SOC environment for monitoring network traf
 - Analyze security logs
 - Investigate incidents
 - Practice threat hunting
-
 ---
 
 # 🛠️ Technologies
